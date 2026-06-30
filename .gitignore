@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.egg-info/
+scratch*/
+node_modules/
+outputs/
+output_csv/
+sample_*_csv/
+.agents/
+.codex/
+*.log
